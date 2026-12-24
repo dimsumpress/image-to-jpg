@@ -6,23 +6,27 @@ Version 1.1.1 | December 23, 2026
 
 ## Why I Built This
 
-If you teach photography, you probably know how frustrating it can be to deal with student submissions. Different file formats, different color spaces, and enormous PSD or PSB files. You end up spending hours downloading, converting, and resizing images.
+I teach photography at a college, and dealing with student submissions can be frustrating. Different file formats, different color spaces, enormous TIFF, PSD, and PSB files... I spend way too much time downloading, converting, and resizing images.
 
-For years, I kept reminding my students to follow the file submission requirements. I even deducted points when they didn't. But that didn't really solve my problem.
+For years, I kept reminding my students to follow the submission requirements. I even took points off when they didn't. But that didn't really solve my problem.
 
-So I wrote a program.
+So I decided to be lazy and write some Python code with AI.
 
-Just run the program and drag a folder from OneDrive, Google Drive, or your computer into Terminal. It automatically converts the images into JPGs and saves them in a new folder called `JPG_AUTO` within the original folder.
+Just run the script and drag a folder from OneDrive, Google Drive, or your computer into Terminal. It automatically converts and compresses images into JPGs and saves them in a new folder called `JPG_AUTO` inside the original folder.
 
-No manual downloading, no uploading the converted files back to the cloud, and no need to open Photoshop, Lightroom, or any other image editing software.
+The exported JPGs have a maximum long edge of 3,000 pixels, use the sRGB color space, and are often around 1 MB each. They're still sharp and more than good enough for archiving student work, presentations, websites, and everyday digital use.
 
-For RAW files, I use RawTherapee as the rendering engine. I compared the results with my Photoshop exports, and the color and sharpness were surprisingly close.
+No manual downloading, no re-uploading, and no need to open Photoshop, Lightroom, Capture One, or any other image editing software. The original files remain untouched.
 
-It's not a perfect program, but it saves me a lot of time. I'd rather spend that time teaching photography or making art.
+For RAW files, I use RawTherapee as the rendering engine. I ran quite a few tests and compared the results with my Photoshop exports. The color and sharpness were surprisingly close.
+
+It's not perfect, but it works. I'd rather spend my time teaching photography, making new work, exploring new media, and spending time with my family than sitting in front of a computer downloading and converting images.
+
+One known issue: CMYK images are not currently supported. I'll fix this after Christmas!
 
 I'm sharing it here for free. If you teach photography or work with a lot of images, feel free to give it a try.
 
-Let me know what you think.
+Let me know what you think!
 
 ## Output Settings
 
